@@ -1,5 +1,5 @@
 """
-ESP32 串口控制 - 主机端测试脚本 (适配 Linux / Jetson)
+ESP32 串口控制 - 主机端测试脚本 
 
 用法:
     python host_test.py                     # 自动检测 ESP32 端口（交互模式）
